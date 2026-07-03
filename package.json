@@ -1,0 +1,25 @@
+{
+  "name": "pi-eve-agent-architect",
+  "version": "0.1.0",
+  "description": "Pi skill for designing, building, securing, evaluating, and shipping production-grade Vercel Eve agents.",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "agent-skills",
+    "eve",
+    "vercel",
+    "ai-agents"
+  ],
+  "license": "MIT",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "references",
+    "templates"
+  ],
+  "pi": {
+    "skills": [
+      "."
+    ]
+  }
+}
