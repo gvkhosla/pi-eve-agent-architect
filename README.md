@@ -19,7 +19,7 @@ It is inspired by `scottschindler/eve-agent-design`, but adapted for Pi’s term
 ### Pi global skill install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pi-eve-agent-architect.git ~/.pi/agent/skills/eve-agent-architect
+git clone https://github.com/gvkhosla/pi-eve-agent-architect.git ~/.pi/agent/skills/eve-agent-architect
 ```
 
 Then restart Pi or run:
@@ -30,16 +30,14 @@ Then restart Pi or run:
 
 ### Pi package install
 
-After publishing this repo, you can install it with:
-
 ```bash
-pi install git:https://github.com/YOUR_USERNAME/pi-eve-agent-architect
+pi install git:github.com/gvkhosla/pi-eve-agent-architect
 ```
 
 For project-local install:
 
 ```bash
-pi install -l git:https://github.com/YOUR_USERNAME/pi-eve-agent-architect
+pi install -l git:github.com/gvkhosla/pi-eve-agent-architect
 ```
 
 ### Direct session use
